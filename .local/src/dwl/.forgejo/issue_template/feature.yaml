@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=https://www.schemastore.org/gitea-issue-forms.json
+name: Feature request
+about: Suggest a feature or improvement
+title: "fr: "
+labels:
+  - "Kind/Feature"
+body:
+  - type: textarea
+    attributes:
+      label: Description

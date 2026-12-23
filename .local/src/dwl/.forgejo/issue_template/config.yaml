@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://www.schemastore.org/gitea-issue-config.json
+blank_issues_enabled: false
+contact_links:
+  - name: Discord
+    url: https://discord.gg/jJxZnrGPWN
+    about: Join us on our Discord server
+  - name: IRC
+    url: https://web.libera.chat/?channels=#dwl
+    about: Join our IRC channel on Libera Chat
+  - name: Matrix
+    url: https://matrix.to/#/#dwl-official:matrix.org
+    about: Join our Matrix space
